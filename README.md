@@ -21,3 +21,6 @@ GearCheck; kullanıcıların bilgisayar donanımlarını ve çevre birimlerini s
 2.Proje klasörünü VS Code ile açın.
 
 3.index.html dosyasına sağ tıklayıp Live Server eklentisi ile tarayıcıda çalıştırın.
+
+## Proje Dosyaları
+- [Google Drive Klasörü](https://drive.google.com/drive/u/0/folders/13lvmR24jYgJmaZlDyqOd6hWodtV8rSSz)
