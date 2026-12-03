@@ -38,11 +38,12 @@ Bu proje, **BLM2537 Ağ Tabanlı Programlamaya Giriş** dersi 2026-2027 Güz Yar
 ## Nasıl Çalıştırılır?
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone [https://github.com/MertYesiloglu/GearCheck.git](https://github.com/MertYesiloglu/GearCheck.git)
+   git clone https://github.com/MertYesiloglu/GearCheck.git
+   ```
 2. İndirilen klasörü VS Code ile açın.
 3. Güncel hafta klasörünün (Hafta05/) içindeki index.html dosyasına sağ tıklayıp Live Server eklentisi ile çalıştırın.
 
 ---
 
-## Proje Dosyaları
+## Haftalık Videolar
 - [Google Drive Klasörü](https://drive.google.com/drive/u/0/folders/13lvmR24jYgJmaZlDyqOd6hWodtV8rSSz)
