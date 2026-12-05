@@ -43,7 +43,7 @@ Bu proje, **BLM2537 Ağ Tabanlı Programlamaya Giriş** dersi 2026-2027 Güz Yar
    git clone https://github.com/MertYesiloglu/GearCheck.git
    ```
 2. İndirilen klasörü VS Code ile açın.
-3. Güncel hafta klasörünün (Hafta05/) içindeki index.html dosyasına sağ tıklayıp Live Server eklentisi ile çalıştırın.
+3. Güncel hafta klasörünün (Hafta06/) içindeki index.html dosyasına sağ tıklayıp Live Server eklentisi ile çalıştırın.
 
 ---
 
