@@ -12,8 +12,9 @@ Bu proje, **BLM2537 Ağ Tabanlı Programlamaya Giriş** dersi 2026-2027 Güz Yar
 - **CSS:** Herhangi bir harici CSS çerçevesi kullanılmadan sıfırdan oluşturulan özel stil yapısı (`css/stil.css`), Flexbox düzeni, `:root` renk değişkenleri, kutu modeli (`border-box`) ve mobil uyumlu **Responsive** mimari.
 - **JavaScript:**
   - **DOM Manipülasyonu & Görünüm Geçişi:** Dinamik kart/tablo satırı oluşturma, sayfa bazlı eleman kontrolü ve `classList.toggle` ile tek tıkla görünüm değiştirme.
-  - **Veri Kalıcılığı (`localStorage`):** Yeni eklenen ekipmanların tarayıcı hafızasında saklanması; `localStorage` boş olduğunda ön tanımlı donanım listesinin otomatik yüklenmesi.
-  - **Form Doğrulama:** Yeni ekipman ekleme ve iletişim formlarında girdi kontrolleri.
+  - **CRUD İşlemleri & Veri Kalıcılığı (`localStorage`):** Yeni ekipman ekleme (Create), listeleme (Read), `URLSearchParams` ile kayıt güncelleme (Update) ve onay mekanizmalı silme (Delete) işlemlerinin tarayıcı hafızasında kalıcı olarak yönetilmesi.
+  - **Görsel Desteği & Hata Yakalama:** Ön tanımlı ve kullanıcı eklemeli ekipman görsellerinin gösterimi; boş veya hatalı görsel bağlantılarında `onerror` ile otomatik varsayılan logo (`images/gear-check.svg`) atanması.
+  - **Gelişmiş Form Doğrulama:** Zorunlu alan kontrollerinin yanı sıra karakter uzunluğu (2–50 karakter) ve sayısal fiyat aralığı (0–1.000.000 TL) doğrulamaları.
 
 ---
 
@@ -32,6 +33,7 @@ Bu proje, **BLM2537 Ağ Tabanlı Programlamaya Giriş** dersi 2026-2027 Güz Yar
 - **Hafta 3:** JavaScript entegrasyonuna başlanması, DOM erişimi ile form alanlarının kontrolü, girdi doğrulamaları (Form Validation) ve dinamik kullanıcı etkileşimlerinin kodlanması.
 - **Hafta 4:** `localStorage` altyapısının kurulması, form üzerinden girilen yeni ekipman verilerinin tarayıcı hafızasında saklanması.
 - **Hafta 5:** Depolanan ekipman verilerinin dinamik olarak listelenmesi, kart ve tablo yapısında gösterilmesi ve arayüz güncellemelerinin yapılması.
+- **Hafta 6:** Ekipman silme ve güncelleme (CRUD) işlevlerinin kodlanması, ekipman görsellerinin (fallback mekanizmasıyla) entegre edilmesi ve gelişmiş form doğrulama kontrollerinin tamamlanması.
 
 ---
 
