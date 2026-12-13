@@ -3,7 +3,7 @@
 Bu proje, **BLM2537 Ağ Tabanlı Programlamaya Giriş** dersi 2026-2027 Güz Yarıyılı dönem projesi kapsamında geliştirilmektedir.
 
 ## Proje Hakkında
-**GearCheck**; bilgisayar donanımları ve çevre birimlerine ilgi duyan kullanıcılar için geliştirilmiş, teknik detayların ve güncel verilerin kolayca incelenebildiği web tabanlı bir ekipman rehberi platformudur. Kullanıcılar donanımları kart veya tablo görünümünde karşılaştırabilir, sisteme yeni ekipman verileri ekleyebilir ve verilerini tarayıcıda kalıcı olarak yönetebilir.
+**GearCheck**; bilgisayar donanımları ve çevre birimlerine ilgi duyan kullanıcılar için geliştirilmiş, teknik detayların ve güncel verilerin kolayca incelenebildiği web tabanlı bir ekipman rehberi platformudur. Kullanıcılar donanımları kart veya tablo görünümünde karşılaştırabilir, anlık arama ve kategori filtreleriyle ürünleri daraltabilir, fiyat veya isme göre sıralayabilir, sisteme yeni ekipman verileri ekleyebilir ve verilerini tarayıcıda kalıcı olarak yönetebilir.
 
 ---
 
@@ -45,7 +45,7 @@ Bu proje, **BLM2537 Ağ Tabanlı Programlamaya Giriş** dersi 2026-2027 Güz Yar
    git clone https://github.com/MertYesiloglu/GearCheck.git
    ```
 2. İndirilen klasörü VS Code ile açın.
-3. Güncel hafta klasörünün (Hafta06/) içindeki index.html dosyasına sağ tıklayıp Live Server eklentisi ile çalıştırın.
+3. Güncel hafta klasörünün (Hafta07/) içindeki index.html dosyasına sağ tıklayıp Live Server eklentisi ile çalıştırın.
 
 ---
 
