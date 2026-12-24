@@ -6,7 +6,7 @@ Bu proje, **BLM2537 Ağ Tabanlı Programlamaya Giriş** dersi 2026-2027 Güz Yar
 GearCheck; bilgisayar donanımları ve çevre birimlerine ilgi duyan kullanıcılar için geliştirilmiş, teknik detayların ve güncel verilerin kolayca incelenebildiği web tabanlı bir ekipman rehberi platformudur. Kullanıcılar donanımları kart veya tablo görünümünde karşılaştırabilir, anlık arama ve kategori filtreleriyle ürünleri daraltabilir, fiyata veya isme göre sıralayabilir, sisteme yeni ekipman verileri ekleyebilir, karanlık/aydınlık mod arasında geçiş yapabilir ve verilerini tarayıcıda kalıcı olarak yönetebilir.
 
 ## Canlı Önizleme
-- **GitHub Pages:** [https://mertyesiloglu.github.io/GearCheck/](https://mertyesiloglu.github.io/GearCheck/)
+- **GitHub Pages:** [https://mertyesiloglu.github.io/GearCheck/Hafta09/]
 
 ## Kullanılan Teknolojiler ve Özellikler
 - **HTML:** Semantik etiket yapısı (`header`, `nav`, `main`, `section`, `footer`, `table`, `form`) ve HTML girdi doğrulamaları.
