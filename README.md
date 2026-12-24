@@ -41,7 +41,7 @@ GearCheck; bilgisayar donanımları ve çevre birimlerine ilgi duyan kullanıcı
 ## Nasıl Çalıştırılır?
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone [https://github.com/MertYesiloglu/GearCheck.git](https://github.com/MertYesiloglu/GearCheck.git)
+   git clone https://github.com/MertYesiloglu/GearCheck.git
 2. İndirilen klasörü VS Code ile açın.
 3. Güncel hafta klasörünün (Hafta09/) içindeki index.html dosyasına sağ tıklayıp Live Server eklentisi ile çalıştırın.
 
